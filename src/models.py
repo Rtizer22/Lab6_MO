@@ -1,3 +1,7 @@
+from xgboost import XGBClassifier
+from catboost import CatBoostClassifier
+from sklearn.ensemble import ExtraTreesClassifier
+
 models = {
     "Extra Trees": ExtraTreesClassifier(
         n_estimators=200,
